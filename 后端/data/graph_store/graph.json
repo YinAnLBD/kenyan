@@ -1,0 +1,215 @@
+{
+  "entities": {
+    "research_background:Dempster": {
+      "id": "research_background:Dempster",
+      "name": "Dempster",
+      "type": "research_background",
+      "count": 3,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "method:Dempster": {
+      "id": "method:Dempster",
+      "name": "Dempster",
+      "type": "method",
+      "count": 3,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "result:Dempster": {
+      "id": "result:Dempster",
+      "name": "Dempster",
+      "type": "result",
+      "count": 3,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "research_background:Lefevre": {
+      "id": "research_background:Lefevre",
+      "name": "Lefevre",
+      "type": "research_background",
+      "count": 2,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "research_question:Dempster": {
+      "id": "research_question:Dempster",
+      "name": "Dempster",
+      "type": "research_question",
+      "count": 2,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "research_question:Lefevre": {
+      "id": "research_question:Lefevre",
+      "name": "Lefevre",
+      "type": "research_question",
+      "count": 2,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "method:Lefevre": {
+      "id": "method:Lefevre",
+      "name": "Lefevre",
+      "type": "method",
+      "count": 2,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "experiment:Dempster": {
+      "id": "experiment:Dempster",
+      "name": "Dempster",
+      "type": "experiment",
+      "count": 2,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "experiment:Lefevre": {
+      "id": "experiment:Lefevre",
+      "name": "Lefevre",
+      "type": "experiment",
+      "count": 1,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "result:Lefevre": {
+      "id": "result:Lefevre",
+      "name": "Lefevre",
+      "type": "result",
+      "count": 1,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "innovation:Lefevre": {
+      "id": "innovation:Lefevre",
+      "name": "Lefevre",
+      "type": "innovation",
+      "count": 1,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "innovation:Dempster": {
+      "id": "innovation:Dempster",
+      "name": "Dempster",
+      "type": "innovation",
+      "count": 2,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "experiment:DS": {
+      "id": "experiment:DS",
+      "name": "DS",
+      "type": "experiment",
+      "count": 1,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "result:DS": {
+      "id": "result:DS",
+      "name": "DS",
+      "type": "result",
+      "count": 1,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "innovation:DS": {
+      "id": "innovation:DS",
+      "name": "DS",
+      "type": "innovation",
+      "count": 1,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "limitation:Dempster": {
+      "id": "limitation:Dempster",
+      "name": "Dempster",
+      "type": "limitation",
+      "count": 1,
+      "papers": [
+        "e5f96bbb"
+      ]
+    },
+    "research_question:BPA": {
+      "id": "research_question:BPA",
+      "name": "BPA",
+      "type": "research_question",
+      "count": 1,
+      "papers": [
+        "c8eb24c0"
+      ]
+    },
+    "research_question:基本概率分配": {
+      "id": "research_question:基本概率分配",
+      "name": "基本概率分配",
+      "type": "research_question",
+      "count": 1,
+      "papers": [
+        "c8eb24c0"
+      ]
+    },
+    "method:BPA": {
+      "id": "method:BPA",
+      "name": "BPA",
+      "type": "method",
+      "count": 1,
+      "papers": [
+        "c8eb24c0"
+      ]
+    },
+    "method:基本概率分配": {
+      "id": "method:基本概率分配",
+      "name": "基本概率分配",
+      "type": "method",
+      "count": 1,
+      "papers": [
+        "c8eb24c0"
+      ]
+    },
+    "experiment:BPA": {
+      "id": "experiment:BPA",
+      "name": "BPA",
+      "type": "experiment",
+      "count": 1,
+      "papers": [
+        "c8eb24c0"
+      ]
+    },
+    "experiment:有最大邓熵的基本概率分配": {
+      "id": "experiment:有最大邓熵的基本概率分配",
+      "name": "有最大邓熵的基本概率分配",
+      "type": "experiment",
+      "count": 1,
+      "papers": [
+        "c8eb24c0"
+      ]
+    }
+  },
+  "relations": [],
+  "paper_nodes": {
+    "e5f96bbb": {
+      "id": "e5f96bbb",
+      "name": "（4）Haenni R_Are alternatives to Dempster",
+      "type": "paper"
+    },
+    "c8eb24c0": {
+      "id": "c8eb24c0",
+      "name": "2. The Maximum Deng Entropy",
+      "type": "paper"
+    }
+  }
+}
