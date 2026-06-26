@@ -15,13 +15,16 @@ class QAService:
         self.conversation_history: List[Dict] = []
         self.max_history = 10
 
-    def ask(self, question: str, paper_id: Optional[str] = None) -> Dict:
-        """问答：检索 + LLM生成"""
+    def ask(self, question: str, paper_id: Optional[str] = None,
+            threshold: float = 0.3) -> Dict:
+        """问答：检索 + LLM生成 (threshold过滤低相似度噪声)"""
         # 问题改写
         rewritten = self._rewrite_question(question)
 
-        # 向量检索
-        retrieved_docs = self.retriever.search(rewritten, top_k=5, paper_id=paper_id)
+        # 向量检索 (带阈值过滤, 排除无关片段)
+        retrieved_docs = self.retriever.search(
+            rewritten, top_k=5, paper_id=paper_id, threshold=threshold
+        )
 
         # 意图识别
         intent = self._extract_intent(question)

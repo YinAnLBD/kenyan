@@ -124,3 +124,11 @@ class TextChunker:
         if ref_ratio > 0.05 and len(text) < 300:
             return False
         return True
+
+
+##无重叠窗口逻辑：chunk_overlap 仅定义未使用，长上下文检索时会丢失段落交界处信息；
+##超大段落无拆分：单段文字超过 chunk_size 时，会直接生成超尺寸块，超出向量模型输入限制；
+##text.find(para) 效率低下：长文本多次 find 会耗时，可改用段落记录原始偏移；
+##章节匹配强依赖 sections 有序：外部传入乱序章节列表会导致章节匹配错误；
+##仅支持双换行分段：对 PDF 解析后换行混乱、单换行分段的文本适配差；
+##参考文献统计只匹配 [数字]，不兼容上标、(1) 等其他引用格式。

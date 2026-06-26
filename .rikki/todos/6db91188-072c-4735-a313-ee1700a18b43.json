@@ -1,31 +1,26 @@
 [ {
-  "id" : "p0",
-  "content" : "Create directory structure + foundations (core/, models/, parsers/, data/)",
+  "id" : "1",
+  "content" : "Rewrite store.py: FAISS index + LRU cache + threshold + 3-tier fallback + CRUD APIs",
   "status" : "completed",
   "priority" : "high"
 }, {
-  "id" : "p1",
-  "content" : "Phase 1: Create api/ routes (split main.py into 9 route files)",
+  "id" : "2",
+  "content" : "Update retriever.py: expose threshold/offset/pagination, keep backward compat",
   "status" : "completed",
   "priority" : "high"
 }, {
-  "id" : "p2",
-  "content" : "Phase 2: Create repositories/ with BaseRepository dual-write pattern",
+  "id" : "3",
+  "content" : "Update chunk_repo.py: add pagination + better binary handling",
   "status" : "completed",
   "priority" : "high"
 }, {
-  "id" : "p3",
-  "content" : "Phase 3: Create services/ + llm/ + vectordb/ layers",
-  "status" : "completed",
-  "priority" : "high"
-}, {
-  "id" : "p4",
-  "content" : "Phase 4: Refactor agents/ system + Create new main.py + run.py entry",
-  "status" : "completed",
-  "priority" : "high"
-}, {
-  "id" : "p_docs",
-  "content" : "Update documentation + verify end-to-end functionality",
+  "id" : "4",
+  "content" : "Update qa_service.py: use threshold filtering",
   "status" : "completed",
   "priority" : "medium"
+}, {
+  "id" : "5",
+  "content" : "Verify server starts with 40 routes intact",
+  "status" : "completed",
+  "priority" : "high"
 } ]
